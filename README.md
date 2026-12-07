@@ -1,6 +1,6 @@
 # Olá, eu sou o Rafael de Jesus 👋
 
-Engenheiro Civil (IME, 2009) e entusiasta de matemática, estatística e ciência de dados.
+Engenheiro de Fortificação e Construção / Engenheiro Civil (IME, 2009) e entusiasta de matemática, estatística e ciência de dados.
 Trabalho com **política habitacional e infraestrutura pública** no Ministério das Cidades,
 transformando dados administrativos em análises e painéis para apoiar decisões.
 
