@@ -28,7 +28,7 @@ rastreabilidade e responsabilidade.
   malhas e utilitários geoespaciais em Python.
 - [Matematica](https://github.com/rafaeldjsm/Matematica): questões
   de matemática e estatística com soluções analíticas e numéricas.
-- [Ultilitarios](https://github.com/rafaeldjsm/Ultilitarios):
+- [Utilitarios](https://github.com/rafaeldjsm/Utilitarios):
   trechos de código úteis do dia a dia, análise de nulos e
   utilitários de dados.
 - [Data_Science](https://github.com/rafaeldjsm/Data_Science):
