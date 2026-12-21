@@ -1,44 +1,43 @@
-# Olá, eu sou o Rafael de Jesus 👋
+# Rafael de Jesus Silva Monteiro
 
-Engenheiro de Fortificação e Construção / Engenheiro Civil (IME, 2009) e entusiasta de matemática, estatística e ciência de dados.
-Trabalho com **política habitacional e infraestrutura pública** no Ministério das Cidades,
-transformando dados administrativos em análises e painéis para apoiar decisões.
+Engenheiro civil formado pelo Instituto Militar de Engenharia
+(IME, 2005–2009). Sou Analista de Infraestrutura em exercício no
+Ministério das Cidades, em assessoria técnica na CGPEH/DPH, com
+monitoramento de programas habitacionais e apoio à decisão a
+partir de bases administrativas.
 
-## 🔭 Foco atual
-- Análise e validação de bases administrativas de habitação e obras
-- Monitoramento de empreendimentos (MCMV/FAR)
-- Automação de relatórios em Python, Power BI e Excel
-- Estudando estatística, econometria e dados em painel
+Minha formação inclui MBA em Perícia, Auditoria e Gestão
+Ambiental pelo IPOG e especialização em Políticas de
+Infraestrutura pela ENAP. Estou no Mestrado Profissional em
+Economia da Universidade de Brasília, iniciado em dezembro de
+2026, e no curso Engenharia de Agentes de IA em Produção, da I2A2.
 
-<p align = "center">
-  <img width = "50%" src = "https://github.com/rafaeldjsm/rafaeldjsm/blob/main/6ca14ae7-735a-4ba2-a203-864b0eebab3d.jpg"/>
-  </p>
+Trabalho com Python, SQL e análise de dados. Estudo métodos
+quantitativos de investimento com o mesmo critério que uso no
+trabalho: regra definida antes do teste, resultado fora da
+amostra, custo declarado e ressalva explícita. Agentes e
+automações, para mim, só fazem sentido com governança,
+rastreabilidade e responsabilidade.
 
-# 💻Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=ffdd54)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=ffdd54).
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Projetos
 
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=rafaeldjsm&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rafaeldjsm&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+- [accounting-agent](https://github.com/rafaeldjsm/accounting-agent):
+  agente contábil do curso da I2A2, com ferramentas executáveis,
+  critérios de parada e aprovação humana.
+- [geodata](https://github.com/rafaeldjsm/geodata): faixas de CEP,
+  malhas e utilitários geoespaciais em Python.
+- [Matematica](https://github.com/rafaeldjsm/Matematica): questões
+  de matemática e estatística com soluções analíticas e numéricas.
+- [Ultilitarios](https://github.com/rafaeldjsm/Ultilitarios):
+  trechos de código úteis do dia a dia, análise de nulos e
+  utilitários de dados.
+- [Data_Science](https://github.com/rafaeldjsm/Data_Science):
+  material de estudos desde a base, organizado por tema.
 
-<!-- ![Visitors](https://countrush-prod.azurewebsites.net/l/badge/?repository=rafaeldjsm.rafaeldjsm) -->
+## Contato
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=rafaeldjsm&label=visualizações&labelColor=%23002857&countColor=%23000000&style=plastic)
+- LinkedIn: https://www.linkedin.com/in/engrmonteiro/
+- Site: https://rafaeldjsm.github.io/
 
-## 🏃 Fora do código
-Corrida de longa distância, musculação e tempo com a família.
-
-## 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/engrmonteiro/)
-
-### ✍️ Quote
-
->“It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who neither know victory nor defeat.” <br>
-― Theodore Roosevelt
+Fora do código: corrida de longa distância, musculação e tempo
+com a família.
