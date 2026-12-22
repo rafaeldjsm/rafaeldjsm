@@ -1,8 +1,8 @@
 # Rafael de Jesus Silva Monteiro
 
-Engenheiro civil formado pelo Instituto Militar de Engenharia
-(IME, 2005–2009). Sou Analista de Infraestrutura em exercício no
-Ministério das Cidades, em assessoria técnica na CGPEH/DPH, com
+Engenheiro de Fortificação e Construção (Eng civil) formado pelo Instituto Militar de Engenharia
+(IME, 2005–2009). Atualmente Analista de Infraestrutura em exercício na
+Secretaria Nacional de Habitação do Ministério das Cidades, atuo com Assessor Técnico em
 monitoramento de programas habitacionais e apoio à decisão a
 partir de bases administrativas.
 
