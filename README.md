@@ -21,6 +21,17 @@ rastreabilidade e responsabilidade.
 
 ## Projetos
 
+- [engenharia-de-orcamento](https://github.com/rafaeldjsm/engenharia-de-orcamento):
+  ferramenta no navegador para orçamento de obras: curva ABC de
+  serviços, insumos e mão de obra, horas-homem, explosão de
+  composições, curva S, sensibilidade de preços e importação da
+  base SINAPI oficial da Caixa, sem servidor.
+- [avaliacao-de-imoveis](https://github.com/rafaeldjsm/avaliacao-de-imoveis):
+  avaliação de imóveis por regressão linear no navegador, com
+  diagnósticos, intervalo de confiança e arbítrio, sem servidor.
+- [Quant](https://github.com/rafaeldjsm/Quant): métodos
+  quantitativos de investimento testados fora da amostra, com
+  custo declarado e ressalva explícita.
 - [accounting-agent](https://github.com/rafaeldjsm/accounting-agent):
   agente contábil do curso da I2A2, com ferramentas executáveis,
   critérios de parada e aprovação humana.
